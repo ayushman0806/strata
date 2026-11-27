@@ -109,7 +109,7 @@ flowchart TD
 
 ```bash
 git clone <YOUR_REPOSITORY_URL>
-cd sylvasearch
+cd strata
 ```
 
 ### 2. Start the backend
@@ -215,7 +215,7 @@ For bugs or feature ideas, use the repository's **Issues** tab.
 
 ## 🔐 Responsible Crawling
 
-SylvaSearch is designed to retrieve and index web content responsibly.
+Strata is designed to retrieve and index web content responsibly.
 
 - Respect website crawling policies and applicable `robots.txt` rules.
 - Use reasonable request rates.
@@ -232,7 +232,7 @@ Add your chosen open-source license here. Until a license is included, users sho
 
 ### 🌿 Built with curiosity. Improved with every search.
 
-**SylvaSearch** — An independent search engine project.
+**Strata** — An independent search engine project.
 
 [⬆ Back to Top](#-sylvasearch)
 
