@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🌿 SylvaSearch
+# 🌿 Strata
 
 ### Search smarter. Discover more.
 
@@ -28,7 +28,7 @@ An independent search engine built around web crawling, indexing, and relevance-
 
 ## 📖 About
 
-**SylvaSearch** is an independent search engine project designed to help users discover relevant information through a searchable web index.
+**Strata** is an independent search engine project designed to help users discover relevant information through a searchable web index.
 
 It combines web crawling, document indexing, ranking algorithms, and a web interface to create a complete search experience.
 
@@ -81,7 +81,7 @@ flowchart TD
     D --> E["🔎 Search API"]
     E --> F["📊 BM25 + Ranking Signals"]
     F --> G["📑 Ranked Results"]
-    G --> H["💻 SylvaSearch Frontend"]
+    G --> H["💻 Strata Frontend"]
     I["🗄️ SQLite Database"] <--> B
     I <--> D
     I <--> E
